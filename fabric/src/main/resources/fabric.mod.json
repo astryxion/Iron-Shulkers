@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": ["${mod_author}"],
+  "contributors": ["${credits}"],
+  "contact": {
+    "homepage": "https://github.com/astryxion/Iron-Shulkers",
+    "sources": "https://github.com/astryxion/Iron-Shulkers",
+    "issues": "https://github.com/astryxion/Iron-Shulkers/issues"
+  },
+  "license": "${license}",
+  "icon": "assets/ironshulkerbox/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.astryxion.ironshulkerbox.fabric.IronShulkerBoxesFabric"
+    ],
+    "client": [
+      "com.astryxion.ironshulkerbox.fabric.client.IronShulkerBoxesFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "com.astryxion.ironshulkerbox.common.jei.IronShulkerBoxesJEI"
+    ]
+  },
+  "accessWidener": "ironshulkerbox.accesswidener",
+  "mixins": [
+    "ironshulkerbox.mixins.json",
+    "ironshulkerbox.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": ">=26.4",
+    "java": ">=${java_version}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "jei": "*",
+    "modmenu": "*"
+  }
+}
