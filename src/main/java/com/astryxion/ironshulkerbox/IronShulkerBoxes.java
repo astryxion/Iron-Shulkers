@@ -10,6 +10,7 @@ import com.astryxion.ironshulkerbox.common.network.TopStacksSyncPacket;
 import com.astryxion.ironshulkerbox.common.registraton.IronShulkerBoxesBlocks;
 import com.astryxion.ironshulkerbox.common.registraton.IronShulkerBoxesItems;
 import com.astryxion.ironshulkerbox.common.registraton.IronShulkerBoxesBlockEntityTypes;
+import com.astryxion.ironshulkerbox.common.registraton.IronShulkerBoxesMenuTypes;
 import com.astryxion.ironshulkerbox.common.registraton.IronShulkerBoxesRecipes;
 import net.minecraft.core.cauldron.CauldronInteraction;
 import net.minecraft.core.cauldron.CauldronInteractions;
@@ -83,6 +84,7 @@ public class IronShulkerBoxes implements ModInitializer, DataGeneratorEntrypoint
     var ignoredItems = IronShulkerBoxesItems.UPGRADES;
     var ignoredTab = IronShulkerBoxesCreativeTabs.IRON_SHULKER_BOX_TAB_KEY;
     var ignoredBlockEntities = IronShulkerBoxesBlockEntityTypes.IRON_SHULKER_BOX;
+    var ignoredMenus = IronShulkerBoxesMenuTypes.IRON_SHULKER_BOX;
     var ignoredRecipes = IronShulkerBoxesRecipes.SHULKER_BOX_CRAFTING;
     RecipeSynchronization.synchronizeRecipeSerializer(IronShulkerBoxesRecipes.SHULKER_BOX_CRAFTING);
 
