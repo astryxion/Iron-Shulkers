@@ -11,7 +11,7 @@ license="${mod_license}"
     credits="${mod_credits}"
     description='''${mod_description}'''
     displayURL="${mod_display_url}"
-    logoFile="logo.png"
+    iconFile="logo.png"
     displayTest="MATCH_VERSION"
 
 [[dependencies.${mod_id}]]
